@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use Concept Guidance in your work, please cite the paper below."
+title: "Concept Guidance: Precise, Training-Free Latent Control for Text-to-Image Generation"
+type: software
+authors:
+  - family-names: "Röhrich"
+    given-names: "Nikolai"
+  - family-names: "Hans"
+    given-names: "Isabell"
+  - family-names: "Krause"
+    given-names: "Felix"
+  - family-names: "Ommer"
+    given-names: "Björn"
+preferred-citation:
+  type: conference-paper
+  title: "Concept Guidance: Precise, Training-Free Latent Control for Text-to-Image Generation"
+  authors:
+    - family-names: "Röhrich"
+      given-names: "Nikolai"
+    - family-names: "Hans"
+      given-names: "Isabell"
+    - family-names: "Krause"
+      given-names: "Felix"
+    - family-names: "Ommer"
+      given-names: "Björn"
+  conference:
+    name: "German Conference on Pattern Recognition (GCPR)"
+  year: 2026

@@ -1,0 +1,10 @@
+# Runtime dependencies. The custom pipelines track the Diffusers 0.35.1 API.
+torch>=2.4
+diffusers==0.35.1
+transformers==4.56.1
+accelerate>=1.10
+sentencepiece>=0.2
+protobuf>=5
+numpy>=1.26
+beautifulsoup4>=4.12
+ftfy>=6.2

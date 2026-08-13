@@ -1,0 +1,13 @@
+-r requirements.txt
+
+# Optional dependencies used by the scripts in eval/.
+datasets
+easyocr
+matplotlib
+mediapipe
+opencv-python
+pandas
+scikit-learn
+simple-aesthetics-predictor
+torchvision
+tqdm
